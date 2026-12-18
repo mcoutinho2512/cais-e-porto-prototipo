@@ -5,6 +5,7 @@ Protótipo de proposta comercial. Não é o site oficial.
 ## Arquivos
 - `index.html` — site completo (CSS e JS inline, sem framework)
 - `images/` — logo e fotos capturadas do Instagram @caiseportocamboinhas em resolução de tela; trocar pelos originais em alta
+- `images/hero.mp4` e `images/hero-poster.jpg` — trecho de 12 s (sem som, em loop) cortado do vídeo enviado pelo Magnun, com a marca @caiseportocamboinhas da própria casa; só cenas sem rostos (drone, pratos, drink, pôr do sol). No celular preenche o topo; no computador aparece num quadro ao lado do título
 - `robots.txt` — bloqueia indexação enquanto for protótipo
 
 ## Fontes
@@ -18,6 +19,7 @@ Paleta do logo: marrom #51302b e creme #fbf6e6; azul-petróleo #1f7f8c tirado da
 - Domínio (o canonical usa caiseportocamboinhas.com.br como suposição) e e-mail de contato
 - Preços e pratos (transcritos do PDF de 28/11) e se querem os menus Zero Glúten, Executivo, Café da Manhã e Bebidas também em versão interativa
 - Regras de pet (áreas permitidas), funcionamento do transfer e política de reservas
+- Arquivo original do vídeo (ou um voo horizontal de drone) para o topo no computador
 - Fotos originais e autorização de uso de imagens com clientes
 
 ## Antes de publicar de verdade
