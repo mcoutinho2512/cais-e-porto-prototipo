@@ -5,7 +5,7 @@ Protótipo de proposta comercial. Não é o site oficial.
 ## Arquivos
 - `index.html` — site completo (CSS e JS inline, sem framework)
 - `images/` — logo e fotos capturadas do Instagram @caiseportocamboinhas em resolução de tela; trocar pelos originais em alta
-- `images/hero.mp4` e `images/hero-poster.jpg` — trecho de 12 s (sem som, em loop) cortado do vídeo enviado pelo Magnun, com a marca @caiseportocamboinhas da própria casa; só cenas sem rostos (drone, pratos, drink, pôr do sol). No celular preenche o topo; no computador aparece num quadro ao lado do título
+- `images/hero.mp4` e `images/hero-poster.jpg` — trecho de 12 s (sem som, em loop) cortado do vídeo enviado pelo Magnun, com a marca @caiseportocamboinhas da própria casa; só cenas sem rostos (drone, pratos, drink, pôr do sol). No celular usa `hero.mp4` (vertical); no computador usa `images/hero-wide.mp4`, a mesma sequência recortada na horizontal (1280×720). Os dois ficam como fundo do topo inteiro
 - `robots.txt` — bloqueia indexação enquanto for protótipo
 
 ## Fontes
